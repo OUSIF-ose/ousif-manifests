@@ -1,5 +1,7 @@
 # OUSIF Deployment Manifests
 
+> **Moved:** this repository has been merged, with its full commit history, into [`deploy`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/deploy) of [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core). Development, issues and pull requests continue there. This repository is no longer updated; the content below is kept for reference only.
+
 > Container deployment baselines for the OUSIF connector draft on a local machine, Tencent Cloud Lighthouse and Synology NAS.
 >
 > This is the full English translation of [`README.md`](README.md). The Chinese document is the working source of truth; both language versions must be updated in the same change.
